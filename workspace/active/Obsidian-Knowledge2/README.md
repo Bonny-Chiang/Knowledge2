@@ -1,4 +1,4 @@
-# 知识库-Knowledge2
+# Obsidian-Knowledge2
 
 ## Purpose
 
