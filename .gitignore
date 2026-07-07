@@ -60,3 +60,7 @@ Desktop.ini
 # Generated exports
 exports/
 generated/
+
+# Dialogue log runtime artifacts
+workspace/active/Codex-Dialogue-Log/.launchd.out.log
+workspace/active/Codex-Dialogue-Log/.launchd.err.log

@@ -19,11 +19,9 @@
     <key>Minute</key>
     <integer>55</integer>
   </dict>
-  <key>WorkingDirectory</key>
-  <string>/Users/nn/Documents/Codex/Knowledge2</string>
   <key>StandardOutPath</key>
-  <string>/Users/nn/Documents/Codex/Knowledge2/workspace/active/Codex-Dialogue-Log/.launchd.out.log</string>
+  <string>/Users/nn/Library/Logs/Codex-Dialogue-Log.out.log</string>
   <key>StandardErrorPath</key>
-  <string>/Users/nn/Documents/Codex/Knowledge2/workspace/active/Codex-Dialogue-Log/.launchd.err.log</string>
+  <string>/Users/nn/Library/Logs/Codex-Dialogue-Log.err.log</string>
 </dict>
 </plist>

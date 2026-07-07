@@ -4,6 +4,7 @@ set -eu
 SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
 REPO_ROOT=$(CDPATH= cd -- "$SCRIPT_DIR/.." && pwd)
 LOG_DIR="$REPO_ROOT/workspace/active/Codex-Dialogue-Log"
+LAUNCHD_LOG_DIR="$HOME/Library/Logs"
 DATE=$(date +%F)
 TIME=$(date +%H:%M)
 LOG_FILE="$LOG_DIR/$DATE.md"
@@ -43,6 +44,7 @@ if [ -z "$(tr -d '[:space:]' < "$summary_tmp")" ]; then
 fi
 
 mkdir -p "$LOG_DIR"
+mkdir -p "$LAUNCHD_LOG_DIR"
 
 if [ ! -f "$LOG_FILE" ]; then
   cat > "$LOG_FILE" <<EOF

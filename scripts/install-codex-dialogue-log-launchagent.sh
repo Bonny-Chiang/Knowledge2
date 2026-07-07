@@ -5,8 +5,8 @@ SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
 PLIST_SRC="$SCRIPT_DIR/com.codex.dialogue-log.daily.plist"
 PLIST_DST="$HOME/Library/LaunchAgents/com.codex.dialogue-log.daily.plist"
 LABEL="com.codex.dialogue-log.daily"
-UID="$(id -u)"
-DOMAIN="gui/$UID"
+USER_ID="$(id -u)"
+DOMAIN="gui/$USER_ID"
 
 if [ ! -f "$PLIST_SRC" ]; then
   echo "Missing plist: $PLIST_SRC" >&2
@@ -15,6 +15,7 @@ fi
 
 mkdir -p "$HOME/Library/LaunchAgents"
 cp "$PLIST_SRC" "$PLIST_DST"
+xattr -d com.apple.provenance "$PLIST_DST" >/dev/null 2>&1 || true
 
 if launchctl print "$DOMAIN/$LABEL" >/dev/null 2>&1; then
   launchctl bootout "$DOMAIN" "$PLIST_DST" >/dev/null 2>&1 || true
