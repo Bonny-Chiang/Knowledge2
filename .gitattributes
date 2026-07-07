@@ -1,0 +1,30 @@
+# Normalize text files across platforms.
+* text=auto
+
+# Markdown and code should remain normal Git-tracked text.
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.ts text eol=lf
+*.sh text eol=lf
+
+# Git LFS reservation:
+# Install and enable Git LFS before uncommenting these patterns:
+#   git lfs install
+#   git lfs track "*.pdf"
+#   git lfs track "*.mp4"
+#
+# *.pdf filter=lfs diff=lfs merge=lfs -text
+# *.epub filter=lfs diff=lfs merge=lfs -text
+# *.zip filter=lfs diff=lfs merge=lfs -text
+# *.mp3 filter=lfs diff=lfs merge=lfs -text
+# *.wav filter=lfs diff=lfs merge=lfs -text
+# *.mp4 filter=lfs diff=lfs merge=lfs -text
+# *.mov filter=lfs diff=lfs merge=lfs -text
+# *.png filter=lfs diff=lfs merge=lfs -text
+# *.jpg filter=lfs diff=lfs merge=lfs -text
+# *.jpeg filter=lfs diff=lfs merge=lfs -text

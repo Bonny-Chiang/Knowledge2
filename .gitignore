@@ -1,2 +1,62 @@
+# macOS / Finder
 .DS_Store
-wiki-测试/.obsidian/workspace.json
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+
+# Obsidian local workspace state
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
+**/.obsidian/cache/
+**/.obsidian/plugins/*/data.json
+
+# Editor and local machine state
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment files and local secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node / JavaScript tooling
+node_modules/
+.npm/
+.pnpm-store/
+dist/
+build/
+.next/
+.vite/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# OS and archive byproducts
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Generated exports
+exports/
+generated/
