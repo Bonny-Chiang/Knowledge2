@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.codex.dialogue-log.daily</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/sh</string>
+    <string>/Users/nn/Documents/Codex/Knowledge2/scripts/update-codex-dialogue-log.sh</string>
+    <string>--summary-file</string>
+    <string>/Users/nn/Documents/Codex/Knowledge2/workspace/active/Codex-Dialogue-Log/today-summary.md</string>
+    <string>--push</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Hour</key>
+    <integer>23</integer>
+    <key>Minute</key>
+    <integer>55</integer>
+  </dict>
+  <key>WorkingDirectory</key>
+  <string>/Users/nn/Documents/Codex/Knowledge2</string>
+  <key>StandardOutPath</key>
+  <string>/Users/nn/Documents/Codex/Knowledge2/workspace/active/Codex-Dialogue-Log/.launchd.out.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/nn/Documents/Codex/Knowledge2/workspace/active/Codex-Dialogue-Log/.launchd.err.log</string>
+</dict>
+</plist>
